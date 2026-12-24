@@ -1,0 +1,53 @@
+{
+ "custom-tab-bar/index.wxml": {
+  "ops": null
+ },
+ "pages/index/index.skeleton.wxml": {
+  "ops": null
+ },
+ "pages/outfit/catalog-body.wxml": {
+  "ops": null
+ },
+ "components/item-thumb/item-thumb.wxml": {
+  "ops": null
+ },
+ "components/pixel-ui/pixel-button/index.wxml": {
+  "ops": null
+ },
+ "components/pixel-ui/pixel-panel/index.wxml": {
+  "ops": null
+ },
+ "pages/outfit/outfit.wxml": {
+  "ops": null
+ },
+ "components/pixel-ui/pixel-input/index.wxml": {
+  "ops": null
+ },
+ "components/pixel-ui/pixel-sheet/index.wxml": {
+  "ops": null
+ },
+ "miniprogram_npm/tdesign-miniprogram/icon/icon.wxml": {
+  "ops": null
+ },
+ "pages/account/account.wxml": {
+  "ops": null
+ },
+ "pages/index/index.wxml": {
+  "ops": null
+ },
+ "pages/interaction/interaction.wxml": {
+  "ops": null
+ },
+ "pages/me/me.wxml": {
+  "ops": null
+ },
+ "pages/pets/pets.wxml": {
+  "ops": null
+ },
+ "pages/workshop/detail/detail.wxml": {
+  "ops": null
+ },
+ "pages/workshop/workshop.wxml": {
+  "ops": null
+ }
+}
