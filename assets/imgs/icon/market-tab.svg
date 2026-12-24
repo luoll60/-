@@ -1,0 +1,23 @@
+<!-- 市场图标 - 用于生成 PNG -->
+<!-- 建议尺寸：81x81px (TabBar 图标标准) -->
+<svg width="81" height="81" viewBox="0 0 81 81" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆角矩形 -->
+  <rect x="4" y="4" width="73" height="73" rx="12" fill="#0052D9"/>
+
+  <!-- 市场建筑屋顶 -->
+  <path d="M40.5 18L20 32H61L40.5 18Z" fill="white" fill-opacity="0.95"/>
+
+  <!-- 市场建筑主体 -->
+  <rect x="24" y="34" width="33" height="28" rx="3" fill="white" fill-opacity="0.95"/>
+
+  <!-- 门 -->
+  <rect x="34" y="44" width="13" height="18" rx="2" fill="#0052D9"/>
+
+  <!-- 窗户 -->
+  <rect x="28" y="38" width="6" height="6" rx="1" fill="#FF5522"/>
+  <rect x="50" y="38" width="6" height="6" rx="1" fill="#FF5522"/>
+
+  <!-- 货币符号 -->
+  <circle cx="58" cy="58" r="10" fill="#FFD700"/>
+  <path d="M58 53V63M55 55H61M55 59H60" stroke="#B8860B" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
