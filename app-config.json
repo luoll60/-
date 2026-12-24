@@ -1,0 +1,120 @@
+{
+  "entryPagePath": "pages/index/index.html",
+  "pages": [
+    "pages/index/index",
+    "pages/outfit/outfit",
+    "pages/interaction/interaction",
+    "pages/pets/pets",
+    "pages/workshop/workshop",
+    "pages/workshop/detail/detail",
+    "pages/me/me",
+    "pages/account/account"
+  ],
+  "page": {
+    "pages/index/index.html": {
+      "window": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    "pages/outfit/outfit.html": {
+      "window": {
+        "disableScroll": true,
+        "navigationStyle": "custom"
+      }
+    },
+    "pages/interaction/interaction.html": {
+      "window": {
+        "navigationBarTitleText": "家具图鉴"
+      }
+    },
+    "pages/pets/pets.html": {
+      "window": {
+        "disableScroll": true,
+        "navigationStyle": "custom"
+      }
+    },
+    "pages/workshop/workshop.html": {
+      "window": {
+        "navigationBarTitleText": "工坊",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#f7efe6"
+      }
+    },
+    "pages/workshop/detail/detail.html": {
+      "window": {
+        "navigationBarTitleText": "分享存档",
+        "backgroundColor": "#f7efe6"
+      }
+    },
+    "pages/me/me.html": {
+      "window": {
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#f7efe6"
+      }
+    },
+    "pages/account/account.html": {
+      "window": {
+        "navigationBarTitleText": "账户中心",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#f7efe6"
+      }
+    }
+  },
+  "global": {
+    "window": {
+      "navigationBarTitleText": "皮卡堂工坊",
+      "navigationStyle": "custom",
+      "navigationBarTextStyle": "black",
+      "navigationBarBackgroundColor": "#ffffff"
+    }
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#666666",
+    "selectedColor": "#0052D9",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index.html",
+        "text": "首页",
+        "iconData": "iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAByElEQVR4XtWTMU7FMBBEI+jTcAoqDgASJWdAouQcSLQI/bNQIEo4AaKjoIdToAQ2+mONh10SOwlfRBo5chzP8+64aWY8Xdf1pdI9Zj/YuG3byVoFBhAnV499//kxaQSM7jXrYZCpWhXEThvp/ukt0+ogenIGOTy+G/RnIDcPr0kMcnb7vDwIUs83pgZkFgybsxhAW6TCP7NBYGynjUZkxEargo6LgkTSCnhaDAT996TX1VMRiIaS86HmYyC4vhpY9fzxRKGE0H/OAt7ZGCB2a6puDp/8tyDyHN5hDFPNR1FOABIFUc3HQLyxCCTqv857ayCtRFVFIhOd99aworAWgXA7GETbxGtWCav2n0GmZsRTcWvUpAbEG4tBWAwSCWsgrUR1RTwTnffWsP5vWPFRQeZmxFPYmkR4dJDkmdSAeCNXJQMCxEt/OQggLAaJhDWQVoIrggNnMAxy8d70zeY0NNF5b82YzMt8Bq8tTNYWBcEJPBA+IYPoLfHmms2eDzKU6dvcpCDW//3r80EKYt+QD4DoLcG+mGMIFyTlg2AAgG/2XgJie3CV9bBZRgBiH/ETjHkOAkwEknKwhWCQVAV+9zKyK2W3Ztf6Am8t06MR9biCAAAAAElFTkSuQmCC",
+        "selectedIconData": "iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAByElEQVR4XtWTMU7FMBBEI+jTcAoqDgASJWdAouQcSLQI/bNQIEo4AaKjoIdToAQ2+mONh10SOwlfRBo5chzP8+64aWY8Xdf1pdI9Zj/YuG3byVoFBhAnV499//kxaQSM7jXrYZCpWhXEThvp/ukt0+ogenIGOTy+G/RnIDcPr0kMcnb7vDwIUs83pgZkFgybsxhAW6TCP7NBYGynjUZkxEargo6LgkTSCnhaDAT996TX1VMRiIaS86HmYyC4vhpY9fzxRKGE0H/OAt7ZGCB2a6puDp/8tyDyHN5hDFPNR1FOABIFUc3HQLyxCCTqv857ayCtRFVFIhOd99aworAWgXA7GETbxGtWCav2n0GmZsRTcWvUpAbEG4tBWAwSCWsgrUR1RTwTnffWsP5vWPFRQeZmxFPYmkR4dJDkmdSAeCNXJQMCxEt/OQggLAaJhDWQVoIrggNnMAxy8d70zeY0NNF5b82YzMt8Bq8tTNYWBcEJPBA+IYPoLfHmms2eDzKU6dvcpCDW//3r80EKYt+QD4DoLcG+mGMIFyTlg2AAgG/2XgJie3CV9bBZRgBiH/ETjHkOAkwEknKwhWCQVAV+9zKyK2W3Ztf6Am8t06MR9biCAAAAAElFTkSuQmCC"
+      },
+      {
+        "pagePath": "pages/workshop/workshop.html",
+        "text": "工坊",
+        "iconData": "iVBORw0KGgoAAAANSUhEUgAAACsAAAArBAMAAAATc2zzAAAAMFBMVEVMaXEtLi3l4N5bMw+7w81SVFDETxjtjyZ9fHWhop4oGRaXThjZtYq1iFhXxucGhae0DlmdAAAAAXRSTlMAQObYZgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAaNJREFUeNq10zFPwkAUB3Av8QPwTgpF0aSvJGqig56LMAG3OdVEBJ1Y2oGJhQ4mJjhoHRlqwLgoTnXSbhgXY3BBE8KKI3HzI6iFINLSycQbf33377vcu6mp/1gQmLRpIOeXPrULC7mKD5MdM+AbbYIf92qKHwumHxMwI5PhpCfUlMnw6KuQU+a95eShzxdtD889rTghqy+e8pnu1mrnMe1hAhDkMn9s511ORKMSlVutbtHFVDSMSuetrbmqCUayximEtNLtOEsoHmeNzLOquUIoF07UakZralfSWBtpLp5pp5lmq3Gd/NUajYknqpEp6PXRfZJI2VRkXFSr+4UbOzlkQiVFA7i/V409OxEcKS6VQwCafnC0LVPp58wAKEIZdnU9hRSlYYCul6jzSciFCxZPYWCg69LXJ6dr/T2zFrNw0B3Fdenw450yRwNW/Sa+MfghpBDDehFlp3y2Ydnx4QkdD+t5RLYGLGEz6+cowEOqw8jsBmP133uHJC5jf93J8fFpgFRswDa6Z8RxvikjeicHOMoMJ+ep36ffCAMH/7f093f4Da73bsRC8e4rAAAAAElFTkSuQmCC",
+        "selectedIconData": "iVBORw0KGgoAAAANSUhEUgAAACsAAAArBAMAAAATc2zzAAAAMFBMVEVMaXEtLi3l4N5bMw+7w81SVFDETxjtjyZ9fHWhop4oGRaXThjZtYq1iFhXxucGhae0DlmdAAAAAXRSTlMAQObYZgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAaNJREFUeNq10zFPwkAUB3Av8QPwTgpF0aSvJGqig56LMAG3OdVEBJ1Y2oGJhQ4mJjhoHRlqwLgoTnXSbhgXY3BBE8KKI3HzI6iFINLSycQbf33377vcu6mp/1gQmLRpIOeXPrULC7mKD5MdM+AbbYIf92qKHwumHxMwI5PhpCfUlMnw6KuQU+a95eShzxdtD889rTghqy+e8pnu1mrnMe1hAhDkMn9s511ORKMSlVutbtHFVDSMSuetrbmqCUayximEtNLtOEsoHmeNzLOquUIoF07UakZralfSWBtpLp5pp5lmq3Gd/NUajYknqpEp6PXRfZJI2VRkXFSr+4UbOzlkQiVFA7i/V409OxEcKS6VQwCafnC0LVPp58wAKEIZdnU9hRSlYYCul6jzSciFCxZPYWCg69LXJ6dr/T2zFrNw0B3Fdenw450yRwNW/Sa+MfghpBDDehFlp3y2Ydnx4QkdD+t5RLYGLGEz6+cowEOqw8jsBmP133uHJC5jf93J8fFpgFRswDa6Z8RxvikjeicHOMoMJ+ep36ffCAMH/7f093f4Da73bsRC8e4rAAAAAElFTkSuQmCC"
+      },
+      {
+        "pagePath": "pages/me/me.html",
+        "text": "我的",
+        "iconData": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAqklEQVR4Xp2Syw2AIBBEuViCZXi0ChvxYj9WZD0m3sEMYciyC/ghmYTgzGOW6FxnrfMQIH3+aiHovQ/h3MIyjd8hACD8CxDDh8sA7LsQzkoxjBE4BiFSMYwNb5IB7gtIAhWtfgGSqi2kTFgAzJvoJhrWDRNw7eLlK0EIniZAGo0SqA9QN8IcWz01yLcLAI15NAUtILq+NhAi1QTgTzQVkwffqgAazGFlad8NkUK3RAoiGJYAAAAASUVORK5CYII=",
+        "selectedIconData": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAqklEQVR4Xp2Syw2AIBBEuViCZXi0ChvxYj9WZD0m3sEMYciyC/ghmYTgzGOW6FxnrfMQIH3+aiHovQ/h3MIyjd8hACD8CxDDh8sA7LsQzkoxjBE4BiFSMYwNb5IB7gtIAhWtfgGSqi2kTFgAzJvoJhrWDRNw7eLlK0EIniZAGo0SqA9QN8IcWz01yLcLAI15NAUtILq+NhAi1QTgTzQVkwffqgAazGFlad8NkUK3RAoiGJYAAAAASUVORK5CYII="
+      }
+    ]
+  },
+  "resizable": true,
+  "rendererOptions": {
+    "skyline": {
+      "disableABTest": true,
+      "defaultDisplayBlock": true,
+      "defaultContentBox": true,
+      "sdkVersionBegin": "3.4.3",
+      "sdkVersionEnd": "15.255.255"
+    }
+  },
+  "darkmode": true,
+  "renderer": {
+    "allUsed": ["webview"],
+    "default": "webview"
+  },
+  "resolveAlias": {
+    "@behaviors/*": "behaviors/*"
+  },
+  "componentFramework": {
+    "allUsed": ["exparser"],
+    "default": "exparser"
+  }
+}

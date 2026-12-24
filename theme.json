@@ -1,0 +1,16 @@
+{
+  "light": {
+    "navTxtStyle": "black",
+    "tabBarBg": "#ffffff",
+    "tabBarColor": "#666666",
+    "tabBarSelectedColor": "#0052D9",
+    "navBg": "#ffffff"
+  },
+  "dark": {
+    "navTxtStyle": "white",
+    "tabBarBg": "#181818",
+    "tabBarColor": "#8b8b8b",
+    "tabBarSelectedColor": "#4582e6",
+    "navBg": "#181818"
+  }
+}
